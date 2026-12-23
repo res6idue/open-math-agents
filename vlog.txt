@@ -1,0 +1,400 @@
+08:36:30 #315165 run 51286771337.1: 123s head=147cb5805ea95ec7c2ee0712a8126f34273eb3e1 dispatched_at=1798014866 verdict_started_at=1798014867 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=1 refs=1 decide=2 blobapi=2 blobready=2 lintrecent=5 lintprep=11 indexed=11 lint=11 orderstart=11 orderclear=11 reserve=12 premerge=13 gmheadleft=1 gmfilelock=13 gmqueued=13 gmresult=121 gmres=ok merged=121 end=123exit 0 merged by git
+08:36:38 #276150 run 51267672356.1: 26s head=9ce998e5014630d1ec6554dcb616e5f341168b3b dispatched_at=1798014971 verdict_started_at=1798014972 order_mode=use  Tphases=pr=0 prquery=2 gitreadskip=3 refs=4 decide=5 blobapi=5 blobready=6 lintlocal=10 lintprep=15 indexed=15 lint=15 orderstart=15 orderclear=16 reserve=16 premerge=18 gmheadok=18 gmheadfetch=18 gmheadtries=1 end=26exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/276150/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=2 gitreadskip=3 refs=4 decide=5 blobapi=5 blobready=6 lintlocal=10 lintprep=15 indexed=15 lint=15 orderstart=15 orderclear=16 reserve=16 premerge=18 gmheadok=18 gmheadfetch=18 gmheadtries=1 end=26
+08:36:38 #276150 run 51267672356.1: worker failed before a decision, retained for retry
+08:36:41 #334715 run 51155460107.1: 103s head=4fa1a964395372ea5ad8ccc78f1679a1d317ff99 dispatched_at=1798014897 verdict_started_at=1798014898 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 refs=3 decide=3 blobapi=3 blobready=4 lintrecent=5 lintprep=80 indexed=81 lint=91 orderstart=91 orderclear=91 reserve=92 premerge=93 gmheadok=94 gmheadfetch=94 gmheadgot=103 end=103exit 1 
+    git merge (1): head: confirmed by the API
+    the file is not in the head
+    Tphases=pr=0 prquery=1 gitreadskip=2 refs=3 decide=3 blobapi=3 blobready=4 lintrecent=5 lintprep=80 indexed=81 lint=91 orderstart=91 orderclear=91 reserve=92 premerge=93 gmheadok=94 gmheadfetch=94 gmheadgot=103 end=103
+08:36:41 #334715 run 51155460107.1: worker failed before a decision, retained for retry
+08:36:43 #336890 run 51187566428.1: 93s head=5c456ca4bbec4a24aac64476d26d1ac6568c1b95 dispatched_at=1798014910 verdict_started_at=1798014910 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=2 blobapi=2 blobready=3 lintrecent=4 lintprep=77 indexed=78 lint=78 orderstart=78 orderclear=79 reserve=79 premerge=81 gmheadleft=1 gmfilelock=81 gmheadok=82 gmheadfetch=82 gmheadtries=1 end=93exit 1 merged by git
+    fatal: expected 'acknowledgments'
+    cannot fetch the head
+    not merged by git: a physics problem's file never goes through the merge API (it cannot pin main): reviewed again
+    Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=2 blobapi=2 blobready=3 lintrecent=4 lintprep=77 indexed=78 lint=78 orderstart=78 orderclear=79 reserve=79 premerge=81 gmheadleft=1 gmfilelock=81 gmheadok=82 gmheadfetch=82 gmheadtries=1 end=93
+08:36:43 #336890 run 51187566428.1: worker failed before a decision, retained for retry
+08:37:08 #337556 run 51224288749.1: 32s head=d137cb4ac3554bb9a92991e3602afcdb93996c41 dispatched_at=1798014995 verdict_started_at=1798014996 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=8 refs=9 decide=10 blobapi=10 blobready=11 lintrefapi=15 lintrecent=16 lintprep=22 indexed=23 lint=23 orderstart=23 orderclear=23 reserve=23 premerge=24 gmheadok=25 gmheadfetch=25 gmheadtries=1 end=32exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/337556/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=8 refs=9 decide=10 blobapi=10 blobready=11 lintrefapi=15 lintrecent=16 lintprep=22 indexed=23 lint=23 orderstart=23 orderclear=23 reserve=23 premerge=24 gmheadok=25 gmheadfetch=25 gmheadtries=1 end=32
+08:37:08 #337556 run 51224288749.1: worker failed before a decision, retained for retry
+08:37:09 #337036 run 51199031246.1: 37s head=540fe923b20ea6b2a896bbfdeb3c23158a6a02e6 dispatched_at=1798014991 verdict_started_at=1798014992 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=9 pathverified=10 projectedfiles=10 refs=10 decide=10 blobprojected=10 lintrefapi=14 lintrecent=16 lintprep=21 indexed=22 lint=27 landedasked=28 earlylanded=28 premerge=28 end=37exit 0 already on main
+08:37:10 #337309 run 51211680820.1: 38s head=9416cdbedbfc9fbc226d4ac09c8187c34ceb3402 dispatched_at=1798014991 verdict_started_at=1798014992 order_mode=use  Tphases=pr=0 prquery=2 gitreadskip=4 refs=13 decide=14 blobapi=14 blobready=14 lintrefapi=18 lintrecent=20 lintprep=25 indexed=26 lint=35 orderstart=35 orderclear=35 reserve=35 premerge=36 gmheadok=36 gmheadfetch=36 gmheadtries=1 end=38exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/337309/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=2 gitreadskip=4 refs=13 decide=14 blobapi=14 blobready=14 lintrefapi=18 lintrecent=20 lintprep=25 indexed=26 lint=35 orderstart=35 orderclear=35 reserve=35 premerge=36 gmheadok=36 gmheadfetch=36 gmheadtries=1 end=38
+08:37:10 #337309 run 51211680820.1: worker failed before a decision, retained for retry
+08:37:10 #338530 run 51251130538.1: 34s head=169abbf322ead136bda927dfe6ff97936503d257 dispatched_at=1798014995 verdict_started_at=1798014996 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=9 pathverified=10 projectedfiles=10 refs=10 decide=10 blobprojected=11 lintrefapi=14 lintrecent=16 lintprep=21 indexed=22 lint=26 orderstart=26 orderclear=26 reserve=26 premerge=27 gmheadok=27 gmheadfetch=28 gmheadtries=1 end=34exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/338530/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=9 pathverified=10 projectedfiles=10 refs=10 decide=10 blobprojected=11 lintrefapi=14 lintrecent=16 lintprep=21 indexed=22 lint=26 orderstart=26 orderclear=26 reserve=26 premerge=27 gmheadok=27 gmheadfetch=28 gmheadtries=1 end=34
+08:37:11 #338530 run 51251130538.1: worker failed before a decision, retained for retry
+08:37:15 #340135 run 51287939156.1: 4s head=40af1c3697455c9fb99ab357f85bd418ffd9d6d0 dispatched_at=1798015030 verdict_started_at=1798015031 order_mode=use  Tphases=pr=0 gitreadskip=2 refs=3 decide=3 lint=3 end=4exit 0 
+08:37:25 #337311 run 51211435020.1: 49s head=ad49df451dbf5a583494ff1195d6c9f74df34a89 dispatched_at=1798014995 verdict_started_at=1798014996 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=7 refs=12 decide=13 blobapi=13 blobready=14 lintrefapi=18 lintrecent=20 lintprep=24 indexed=25 lint=35 orderstart=35 orderclear=35 reserve=35 premerge=36 gmheadok=37 gmheadfetch=37 gmheadtries=1 end=49exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/337311/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=7 refs=12 decide=13 blobapi=13 blobready=14 lintrefapi=18 lintrecent=20 lintprep=24 indexed=25 lint=35 orderstart=35 orderclear=35 reserve=35 premerge=36 gmheadok=37 gmheadfetch=37 gmheadtries=1 end=49
+08:37:25 #337311 run 51211435020.1: worker failed before a decision, retained for retry
+08:37:29 #337017 run 51198399946.1: 115s head=515b385b8f031555ca1195c97af52d54d52fbac0 dispatched_at=1798014933 verdict_started_at=1798014933 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=3 blobapi=3 blobready=4 lintlocal=8 lintprep=13 indexed=14 lint=18 orderstart=19 orderclear=19 reserve=19 premerge=20 gmheadok=20 gmheadfetch=20 gmheadtries=4 end=115exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/337017/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=3 blobapi=3 blobready=4 lintlocal=8 lintprep=13 indexed=14 lint=18 orderstart=19 orderclear=19 reserve=19 premerge=20 gmheadok=20 gmheadfetch=20 gmheadtries=4 end=115
+08:37:29 #337017 run 51198399946.1: worker failed before a decision, retained for retry
+08:37:33 #298082 run 51274251226.1: 21s head=fd90fd83538a06c9c48e80719206717fd6fb7177 dispatched_at=1798015031 verdict_started_at=1798015032 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 refs=2 decide=3 blobapi=3 blobready=4 lintrecent=7 lintprep=10 indexed=10 lint=10 orderstart=10 orderclear=10 reserve=11 premerge=12 gmheadok=12 gmheadfetch=12 gmheadtries=1 end=21exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/298082/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=2 refs=2 decide=3 blobapi=3 blobready=4 lintrecent=7 lintprep=10 indexed=10 lint=10 orderstart=10 orderclear=10 reserve=11 premerge=12 gmheadok=12 gmheadfetch=12 gmheadtries=1 end=21
+08:37:33 #298082 run 51274251226.1: worker failed before a decision, retained for retry
+08:37:33 #337310 run 51211415002.1: 57s head=f44b74d8609712fa9cad811618745200f65821dc dispatched_at=1798014995 verdict_started_at=1798014996 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=4 pathverified=6 projectedfiles=6 refs=6 decide=6 blobprojected=6 lintrefapi=10 lintrecent=11 lintprep=18 indexed=19 lint=28 orderstart=28 orderclear=28 reserve=28 premerge=29 gmheadok=30 gmheadfetch=30 gmheadtries=2 end=57exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/337310/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=4 pathverified=6 projectedfiles=6 refs=6 decide=6 blobprojected=6 lintrefapi=10 lintrecent=11 lintprep=18 indexed=19 lint=28 orderstart=28 orderclear=28 reserve=28 premerge=29 gmheadok=30 gmheadfetch=30 gmheadtries=2 end=57
+08:37:33 #337310 run 51211415002.1: worker failed before a decision, retained for retry
+08:37:33 #338534 run 51251471457.1: 48s head=d1bb14f60d0f09e2f0f6f2f49877b149e9a39123 dispatched_at=1798015004 verdict_started_at=1798015005 order_mode=use  Tphases=pr=0 prquery=0 gitreadskip=7 refs=9 decide=10 blobapi=10 blobready=11 lintrecent=15 lintprep=18 indexed=19 lint=21 orderstart=21 orderclear=21 reserve=21 premerge=22 gmheadok=23 gmheadfetch=23 gmheadtries=2 end=48exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/338534/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=0 gitreadskip=7 refs=9 decide=10 blobapi=10 blobready=11 lintrecent=15 lintprep=18 indexed=19 lint=21 orderstart=21 orderclear=21 reserve=21 premerge=22 gmheadok=23 gmheadfetch=23 gmheadtries=2 end=48
+08:37:33 #338534 run 51251471457.1: worker failed before a decision, retained for retry
+08:38:00 #338938 run 51267224849.1: 33s head=9a3c90d5f8b29085c6b19bd6870cab933de2d531 dispatched_at=1798015046 verdict_started_at=1798015047 order_mode=use  Tphases=pr=0 prquery=0 gitreadskip=2 pathverified=3 projectedfiles=3 refs=3 decide=4 blobprojected=4 lintrefapi=7 lintrecent=8 lintprep=15 indexed=15 lint=23 orderstart=23 orderclear=23 reserve=23 premerge=24 gmheadok=24 gmheadfetch=24 gmheadtries=1 end=33exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/338938/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=0 gitreadskip=2 pathverified=3 projectedfiles=3 refs=3 decide=4 blobprojected=4 lintrefapi=7 lintrecent=8 lintprep=15 indexed=15 lint=23 orderstart=23 orderclear=23 reserve=23 premerge=24 gmheadok=24 gmheadfetch=24 gmheadtries=1 end=33
+08:38:00 #338938 run 51267224849.1: worker failed before a decision, retained for retry
+08:38:02 #339110 run 51270342125.1: 31s head=5bf27d3c64c38255bcb8e31ad07685a71a0bbd0d dispatched_at=1798015051 verdict_started_at=1798015051 order_mode=use  Tphases=pr=1 prquery=1 gitreadskip=4 refs=5 decide=5 blobapi=5 blobready=6 lintrecent=9 lintprep=16 indexed=16 lint=20 orderstart=20 orderclear=20 reserve=20 premerge=22 gmheadok=22 gmheadfetch=22 gmheadtries=1 end=31exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/339110/head
+    cannot fetch the head
+    Tphases=pr=1 prquery=1 gitreadskip=4 refs=5 decide=5 blobapi=5 blobready=6 lintrecent=9 lintprep=16 indexed=16 lint=20 orderstart=20 orderclear=20 reserve=20 premerge=22 gmheadok=22 gmheadfetch=22 gmheadtries=1 end=31
+08:38:02 #339110 run 51270342125.1: worker failed before a decision, retained for retry
+08:38:02 #338531 run 51250433434.1: 81s head=62499f80fbdcd6663ccf2767907aa78735adc946 dispatched_at=1798015000 verdict_started_at=1798015001 order_mode=use  Tphases=pr=0 prquery=2 gitreadskip=3 pathverified=4 projectedfiles=4 refs=4 decide=5 blobprojected=5 lintrecent=9 lintprep=16 indexed=17 lint=20 orderstart=20 orderclear=20 reserve=21 premerge=21 gmheadok=22 gmheadfetch=22 gmheadtries=3 end=81exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/338531/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=2 gitreadskip=3 pathverified=4 projectedfiles=4 refs=4 decide=5 blobprojected=5 lintrecent=9 lintprep=16 indexed=17 lint=20 orderstart=20 orderclear=20 reserve=21 premerge=21 gmheadok=22 gmheadfetch=22 gmheadtries=3 end=81
+08:38:02 #338531 run 51250433434.1: worker failed before a decision, retained for retry
+08:38:05 #339157 run 51271405729.1: 27s head=5eae1ae02308b70b6688020d714899a007a3a2e7 dispatched_at=1798015056 verdict_started_at=1798015057 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=3 refs=4 decide=4 blobapi=4 blobready=4 lintrefapi=8 lintrecent=9 lintprep=15 indexed=16 lint=16 orderstart=16 orderclear=16 reserve=17 premerge=17 gmheadok=18 gmheadfetch=18 gmheadtries=1 end=27exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/339157/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=3 refs=4 decide=4 blobapi=4 blobready=4 lintrefapi=8 lintrecent=9 lintprep=15 indexed=16 lint=16 orderstart=16 orderclear=16 reserve=17 premerge=17 gmheadok=18 gmheadfetch=18 gmheadtries=1 end=27
+08:38:05 #339157 run 51271405729.1: worker failed before a decision, retained for retry
+08:38:05 #308131 run 51274226505.1: 105s head=1aaa2b9018a51fd241e87d9a659aa1429749df38 dispatched_at=1798014980 verdict_started_at=1798014980 order_mode=use  Tphases=pr=0 prquery=2 gitreadskip=2 refs=3 decide=3 blobapi=3 blobready=4 lintrecent=7 lintprep=92 indexed=92 lint=92 orderstart=92 orderclear=93 reserve=93 premerge=94 gmheadok=94 gmheadfetch=94 gmheadgot=105 end=105exit 1 
+    git merge (1): head: confirmed by the API
+    the file is not in the head
+    Tphases=pr=0 prquery=2 gitreadskip=2 refs=3 decide=3 blobapi=3 blobready=4 lintrecent=7 lintprep=92 indexed=92 lint=92 orderstart=92 orderclear=93 reserve=93 premerge=94 gmheadok=94 gmheadfetch=94 gmheadgot=105 end=105
+08:38:05 #308131 run 51274226505.1: worker failed before a decision, retained for retry
+08:38:10 #337019 run 51198317846.1: 157s head=66adc684a61d3615643c660d2778f10d50b6f37a dispatched_at=1798014933 verdict_started_at=1798014933 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=2 blobapi=2 blobready=3 lintrefapi=7 lintlocal=8 lintprep=86 indexed=87 lint=93 orderstart=93 orderclear=93 reserve=93 premerge=94 gmheadok=95 gmheadfetch=95 gmheadtries=3 end=157exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/337019/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=2 blobapi=2 blobready=3 lintrefapi=7 lintlocal=8 lintprep=86 indexed=87 lint=93 orderstart=93 orderclear=93 reserve=93 premerge=94 gmheadok=95 gmheadfetch=95 gmheadtries=3 end=157
+08:38:10 #337019 run 51198317846.1: worker failed before a decision, retained for retry
+08:38:11 #338533 run 51251098055.1: 86s head=c6b87da05964825c5dce883841fc0896f8764bdb dispatched_at=1798015004 verdict_started_at=1798015005 order_mode=use  Tphases=pr=0 prquery=2 gitreadskip=3 refs=4 decide=4 blobapi=4 blobready=5 lintrefapi=10 lintrecent=11 lintprep=17 indexed=18 lint=18 orderstart=18 orderclear=18 reserve=18 premerge=18 gmheadok=19 gmheadfetch=19 gmheadtries=3 end=86exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/338533/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=2 gitreadskip=3 refs=4 decide=4 blobapi=4 blobready=5 lintrefapi=10 lintrecent=11 lintprep=17 indexed=18 lint=18 orderstart=18 orderclear=18 reserve=18 premerge=18 gmheadok=19 gmheadfetch=19 gmheadtries=3 end=86
+08:38:11 #339152 run 51271670629.1: 36s head=ea8017fc792304b742130e05ae23183aff209d57 dispatched_at=1798015054 verdict_started_at=1798015055 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=3 pathverified=4 projectedfiles=4 refs=4 decide=4 blobprojected=4 lintrefapi=8 lintrecent=8 lintprep=16 indexed=16 lint=25 orderstart=26 orderclear=26 reserve=26 premerge=26 gmheadok=27 gmheadfetch=27 gmheadtries=1 end=36exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/339152/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=3 pathverified=4 projectedfiles=4 refs=4 decide=4 blobprojected=4 lintrefapi=8 lintrecent=8 lintprep=16 indexed=16 lint=25 orderstart=26 orderclear=26 reserve=26 premerge=26 gmheadok=27 gmheadfetch=27 gmheadtries=1 end=36
+08:38:11 #338533 run 51251098055.1: worker failed before a decision, retained for retry
+08:38:12 #339152 run 51271670629.1: worker failed before a decision, retained for retry
+08:38:14 #334940 run 51155367807.1: 192s head=a21782d00f06f05ac82c06a3b2c57fca0f6810dd dispatched_at=1798014900 verdict_started_at=1798014901 order_mode=use  Tphases=pr=1 prquery=2 gitreadskip=6 refs=6 decide=7 blobapi=7 blobready=8 lintrecent=10 lintprep=14 indexed=15 lint=18 orderstart=19 orderclear=19 reserve=19 premerge=19 gmheadok=20 gmheadfetch=20 gmheadtries=5 gmheadgot=192 end=192exit 1 
+    git merge (1): head: confirmed by the API
+    head fetch: refused 4 times, then read
+    the file is not in the head
+    Tphases=pr=1 prquery=2 gitreadskip=6 refs=6 decide=7 blobapi=7 blobready=8 lintrecent=10 lintprep=14 indexed=15 lint=18 orderstart=19 orderclear=19 reserve=19 premerge=19 gmheadok=20 gmheadfetch=20 gmheadtries=5 gmheadgot=192 end=192
+08:38:14 #334940 run 51155367807.1: worker failed before a decision, retained for retry
+08:38:15 #298452 run 51168169172.1: 245s head=932fc8ee75a69440cc6f3d5f04885e5633e18b9c dispatched_at=1798014849 verdict_started_at=1798014849 order_mode=use  Tphases=pr=0 prquery=2 gitreadskip=2 refs=3 decide=3 blobapi=3 blobready=3 lintrefapi=7 lintrecent=7 lintprep=97 indexed=98 lint=98 orderstart=98 orderclear=99 reserve=99 premerge=99 gmheadok=100 gmheadfetch=100 gmheadtries=5 end=245exit 1 
+    error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429
+    fatal: expected 'acknowledgments'
+    cannot fetch the head
+    Tphases=pr=0 prquery=2 gitreadskip=2 refs=3 decide=3 blobapi=3 blobready=3 lintrefapi=7 lintrecent=7 lintprep=97 indexed=98 lint=98 orderstart=98 orderclear=99 reserve=99 premerge=99 gmheadok=100 gmheadfetch=100 gmheadtries=5 end=245
+08:38:15 #298452 run 51168169172.1: worker failed before a decision, retained for retry
+08:38:19 #310204 run 51274226403.1: 118s head=28e15fd6392b07ce0889cda2c6ce332bb10113a8 dispatched_at=1798014980 verdict_started_at=1798014981 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=3 blobapi=3 blobready=3 lintrefapi=7 lintrecent=7 lintprep=92 indexed=93 lint=93 orderstart=93 orderclear=93 reserve=93 premerge=93 gmheadok=94 gmheadfetch=94 gmheadgot=118 end=118exit 1 
+    git merge (1): head: confirmed by the API
+    the file is not in the head
+    Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=3 blobapi=3 blobready=3 lintrefapi=7 lintrecent=7 lintprep=92 indexed=93 lint=93 orderstart=93 orderclear=93 reserve=93 premerge=93 gmheadok=94 gmheadfetch=94 gmheadgot=118 end=118
+08:38:20 #310204 run 51274226403.1: worker failed before a decision, retained for retry
+08:38:23 #280971 run 51267707658.1: 123s head=11a5a9e99dde9e01275c19e7c46bf500d819fb97 dispatched_at=1798014979 verdict_started_at=1798014980 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 refs=3 decide=3 blobapi=3 blobready=4 lintreuse=4 lintprep=90 indexed=91 lint=91 orderstart=91 orderclear=92 reserve=92 premerge=94 gmheadok=94 gmheadfetch=94 gmheadtries=2 end=123exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/280971/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=2 refs=3 decide=3 blobapi=3 blobready=4 lintreuse=4 lintprep=90 indexed=91 lint=91 orderstart=91 orderclear=92 reserve=92 premerge=94 gmheadok=94 gmheadfetch=94 gmheadtries=2 end=123
+08:38:23 #280971 run 51267707658.1: worker failed before a decision, retained for retry
+08:38:28 #339154 run 51271908868.1: 51s head=6d8cbdf301566ca330fa68d208a61411b0c87e9f dispatched_at=1798015056 verdict_started_at=1798015057 order_mode=use  Tphases=pr=0 prquery=0 gitreadskip=3 pathverified=3 projectedfiles=3 refs=3 decide=4 blobprojected=4 lintrefapi=7 lintrecent=8 lintprep=14 indexed=15 lint=23 orderstart=24 ordersame=35 reserve=42 premerge=43 gmheadok=44 gmheadfetch=44 gmheadtries=1 end=50exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/339154/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=0 gitreadskip=3 pathverified=3 projectedfiles=3 refs=3 decide=4 blobprojected=4 lintrefapi=7 lintrecent=8 lintprep=14 indexed=15 lint=23 orderstart=24 ordersame=35 reserve=42 premerge=43 gmheadok=44 gmheadfetch=44 gmheadtries=1 end=50
+08:38:28 #339154 run 51271908868.1: worker failed before a decision, retained for retry
+08:38:30 #311574 run 51274269527.1: 77s head=fa82812016c4abca28c2d61dca0b15fd7beefc0b dispatched_at=1798015032 verdict_started_at=1798015032 order_mode=use  Tphases=pr=0 prquery=0 gitreadskip=1 refs=2 decide=2 blobapi=2 blobready=4 lintrefapi=7 lintrecent=8 lintprep=13 indexed=13 lint=13 orderstart=13 orderclear=14 reserve=14 premerge=14 gmheadok=15 gmheadfetch=15 gmheadtries=3 gmheadgot=76 end=76exit 1 
+    git merge (1): head: confirmed by the API
+    head fetch: refused 2 times, then read
+    the file is not in the head
+    Tphases=pr=0 prquery=0 gitreadskip=1 refs=2 decide=2 blobapi=2 blobready=4 lintrefapi=7 lintrecent=8 lintprep=13 indexed=13 lint=13 orderstart=13 orderclear=14 reserve=14 premerge=14 gmheadok=15 gmheadfetch=15 gmheadtries=3 gmheadgot=76 end=76
+08:38:30 #311574 run 51274269527.1: worker failed before a decision, retained for retry
+08:38:33 #336965 run 51195311307.1: 29s head=ba84077daeb0877acceb9ead79b8b32e2f4ca5c1 dispatched_at=1798015083 verdict_started_at=1798015084 order_mode=use  Tphases=pr=0 prquery=2 gitreadskip=3 refs=4 decide=4 blobapi=4 blobready=5 lintlocal=8 lintprep=16 indexed=17 lint=17 orderstart=18 orderclear=18 reserve=19 premerge=20 gmheadok=21 gmheadfetch=21 gmheadtries=1 end=29exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/336965/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=2 gitreadskip=3 refs=4 decide=4 blobapi=4 blobready=5 lintlocal=8 lintprep=16 indexed=17 lint=17 orderstart=18 orderclear=18 reserve=19 premerge=20 gmheadok=21 gmheadfetch=21 gmheadtries=1 end=29
+08:38:34 #336965 run 51195311307.1: worker failed before a decision, retained for retry
+08:38:36 #336640 run 51168235564.1: 32s head=fbef51343fc1772de9d7129f2aefc760ee4b1e00 dispatched_at=1798015083 verdict_started_at=1798015084 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 refs=3 decide=3 blobapi=3 blobready=4 lintlocal=9 lintprep=19 indexed=19 lint=19 orderstart=19 orderclear=20 reserve=20 premerge=21 gmheadok=22 gmheadfetch=22 gmheadtries=1 end=32exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/336640/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=2 refs=3 decide=3 blobapi=3 blobready=4 lintlocal=9 lintprep=19 indexed=19 lint=19 orderstart=19 orderclear=20 reserve=20 premerge=21 gmheadok=22 gmheadfetch=22 gmheadtries=1 end=32
+08:38:36 #336640 run 51168235564.1: worker failed before a decision, retained for retry
+08:38:39 #336890 run 51187566428.1: 35s head=5c456ca4bbec4a24aac64476d26d1ac6568c1b95 dispatched_at=1798015083 verdict_started_at=1798015084 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=3 refs=4 decide=4 blobapi=4 blobready=5 lintlocal=9 lintprep=15 indexed=16 lint=16 orderstart=17 orderclear=17 reserve=17 premerge=18 gmheadleft=1 gmfilelock=19 gmheadok=20 gmheadfetch=20 gmheadgot=34 end=35exit 1 
+    slot clean: 5 files, 1 MB, 0 leftover lock/tmp
+    git merge (3): head: confirmed by the API
+    writer cooldown
+    Tphases=pr=0 prquery=1 gitreadskip=3 refs=4 decide=4 blobapi=4 blobready=5 lintlocal=9 lintprep=15 indexed=16 lint=16 orderstart=17 orderclear=17 reserve=17 premerge=18 gmheadleft=1 gmfilelock=19 gmheadok=20 gmheadfetch=20 gmheadgot=34 end=35
+08:38:39 #336890 run 51187566428.1: worker failed before a decision, retained for retry
+08:38:39 #298779 run 51168217813.1: 268s head=1b146d9aa4dbeef00dd62741dcaef9c07fd5d1e5 dispatched_at=1798014850 verdict_started_at=1798014851 order_mode=use  Tphases=pr=0 prquery=2 gitreadskip=2 refs=3 decide=3 blobapi=3 blobready=4 lintrefapi=7 lintrecent=7 lintprep=97 indexed=97 lint=98 orderstart=98 orderclear=98 reserve=98 premerge=98 gmheadok=99 gmheadfetch=99 gmheadtries=5 gmheadgot=268 end=268exit 1 
+    git merge (1): head: confirmed by the API
+    head fetch: refused 4 times, then read
+    the file is not in the head
+    Tphases=pr=0 prquery=2 gitreadskip=2 refs=3 decide=3 blobapi=3 blobready=4 lintrefapi=7 lintrecent=7 lintprep=97 indexed=97 lint=98 orderstart=98 orderclear=98 reserve=98 premerge=98 gmheadok=99 gmheadfetch=99 gmheadtries=5 gmheadgot=268 end=268
+08:38:40 #298779 run 51168217813.1: worker failed before a decision, retained for retry
+08:38:52 #310971 run 51274247188.1: 139s head=b2d0f5875d2d29effe6aaa19d31efb8f9eed5de0 dispatched_at=1798014991 verdict_started_at=1798014992 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=5 refs=6 decide=6 blobapi=6 blobready=11 lintrefapi=14 lintrecent=16 lintprep=23 indexed=24 lint=24 orderstart=24 orderclear=24 reserve=24 premerge=26 gmheadok=27 gmheadfetch=27 gmheadtries=4 gmheadgot=139 end=139exit 1 
+    git merge (1): head: confirmed by the API
+    head fetch: refused 3 times, then read
+    the file is not in the head
+    Tphases=pr=0 prquery=1 gitreadskip=5 refs=6 decide=6 blobapi=6 blobready=11 lintrefapi=14 lintrecent=16 lintprep=23 indexed=24 lint=24 orderstart=24 orderclear=24 reserve=24 premerge=26 gmheadok=27 gmheadfetch=27 gmheadtries=4 gmheadgot=139 end=139
+08:38:52 #310971 run 51274247188.1: worker failed before a decision, retained for retry
+08:38:55 #334715 run 51155460107.1: 95s head=4fa1a964395372ea5ad8ccc78f1679a1d317ff99 dispatched_at=1798015040 verdict_started_at=1798015040 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 refs=3 decide=3 blobapi=3 blobready=4 lintrefapi=7 lintrecent=9 lintprep=13 indexed=14 lint=22 orderstart=22 orderclear=22 reserve=22 premerge=23 gmheadok=24 gmheadfetch=24 gmheadtries=3 gmheadgot=94 end=94exit 1 
+    git merge (1): head: confirmed by the API
+    head fetch: refused 2 times, then read
+    the file is not in the head
+    Tphases=pr=0 prquery=1 gitreadskip=2 refs=3 decide=3 blobapi=3 blobready=4 lintrefapi=7 lintrecent=9 lintprep=13 indexed=14 lint=22 orderstart=22 orderclear=22 reserve=22 premerge=23 gmheadok=24 gmheadfetch=24 gmheadtries=3 gmheadgot=94 end=94
+08:38:56 #334715 run 51155460107.1: worker failed before a decision, retained for retry
+08:38:57 #339161 run 51271158447.1: 44s head=b20961d235de4d620a338f178cd3ed719adcbfbb dispatched_at=1798015092 verdict_started_at=1798015093 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=6 pathverified=8 projectedfiles=8 refs=8 decide=8 blobprojected=9 lintrecent=15 lintprep=21 indexed=23 lint=32 orderstart=32 orderclear=32 reserve=32 premerge=34 gmheadok=35 gmheadfetch=35 gmheadtries=1 end=43exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/339161/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=6 pathverified=8 projectedfiles=8 refs=8 decide=8 blobprojected=9 lintrecent=15 lintprep=21 indexed=23 lint=32 orderstart=32 orderclear=32 reserve=32 premerge=34 gmheadok=35 gmheadfetch=35 gmheadtries=1 end=43
+08:38:57 #339161 run 51271158447.1: worker failed before a decision, retained for retry
+08:39:00 #339163 run 51271141996.1: 45s head=a027ca2eb0a4383cba8dbdb8fd3a1622d3e1aff8 dispatched_at=1798015092 verdict_started_at=1798015094 order_mode=use  Tphases=pr=0 prquery=2 gitreadskip=13 refs=15 decide=16 blobapi=16 blobready=17 lintrecent=20 lintprep=28 indexed=30 lint=34 orderstart=34 orderclear=34 reserve=35 premerge=36 gmheadok=37 gmheadfetch=37 gmheadtries=1 end=45exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/339163/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=2 gitreadskip=13 refs=15 decide=16 blobapi=16 blobready=17 lintrecent=20 lintprep=28 indexed=30 lint=34 orderstart=34 orderclear=34 reserve=35 premerge=36 gmheadok=37 gmheadfetch=37 gmheadtries=1 end=45
+08:39:00 #339163 run 51271141996.1: worker failed before a decision, retained for retry
+08:39:08 #335264 run 51155495069.1: 243s head=3c8221ea712b032c6a18cc762f8cb65d98639f21 dispatched_at=1798014905 verdict_started_at=1798014905 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 refs=2 decide=2 blobapi=3 blobready=3 lintrecent=3 lintprep=78 indexed=79 lint=79 orderstart=79 orderclear=80 reserve=80 premerge=82 gmheadok=82 gmheadfetch=82 gmheadtries=5 end=243exit 1 
+    error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429
+    fatal: expected 'acknowledgments'
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=2 refs=2 decide=2 blobapi=3 blobready=3 lintrecent=3 lintprep=78 indexed=79 lint=79 orderstart=79 orderclear=80 reserve=80 premerge=82 gmheadok=82 gmheadfetch=82 gmheadtries=5 end=243
+08:39:09 #335264 run 51155495069.1: worker failed before a decision, retained for retry
+08:39:34 #316578 run 51274247024.1: 139s head=2c790d6678b10de25255eb2ea3a2f896680a2bc3 dispatched_at=1798015034 verdict_started_at=1798015035 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=1 refs=3 decide=3 blobapi=3 blobready=5 lintrefapi=8 lintrecent=8 lintprep=104 indexed=105 lint=105 orderstart=105 orderclear=106 reserve=106 premerge=107 gmheadok=108 gmheadfetch=108 gmheadtries=2 gmheadgot=137 end=139exit 1 
+    git merge (1): head: confirmed by the API
+    head fetch: refused 1 times, then read
+    the file is not in the head
+    Tphases=pr=0 prquery=1 gitreadskip=1 refs=3 decide=3 blobapi=3 blobready=5 lintrefapi=8 lintrecent=8 lintprep=104 indexed=105 lint=105 orderstart=105 orderclear=106 reserve=106 premerge=107 gmheadok=108 gmheadfetch=108 gmheadtries=2 gmheadgot=137 end=139
+08:39:34 #316578 run 51274247024.1: worker failed before a decision, retained for retry
+08:39:37 #298779 run 51168217813.1: 27s head=1b146d9aa4dbeef00dd62741dcaef9c07fd5d1e5 dispatched_at=1798015149 verdict_started_at=1798015150 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=6 refs=7 decide=8 blobapi=8 blobready=8 lintrecent=10 lintprep=14 indexed=15 lint=15 orderstart=15 orderclear=15 reserve=15 premerge=16 gmheadok=17 gmheadfetch=17 gmheadgot=27 end=27exit 1 
+    slot clean: 1 files, 0 MB, 0 leftover lock/tmp
+    git merge (1): head: confirmed by the API
+    the file is not in the head
+    Tphases=pr=0 prquery=1 gitreadskip=6 refs=7 decide=8 blobapi=8 blobready=8 lintrecent=10 lintprep=14 indexed=15 lint=15 orderstart=15 orderclear=15 reserve=15 premerge=16 gmheadok=17 gmheadfetch=17 gmheadgot=27 end=27
+08:39:37 #298779 run 51168217813.1: worker failed before a decision, retained for retry
+08:39:38 #339164 run 51271487092.1: 84s head=64fd806b74526bacde3eaa266e7c2b8047857c15 dispatched_at=1798015092 verdict_started_at=1798015094 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=8 refs=9 decide=10 blobapi=10 blobready=12 lintrecent=14 lintprep=20 indexed=21 lint=31 orderstart=31 ordersame=44 reserve=50 premerge=51 gmheadok=52 gmheadfetch=52 gmheadtries=2 merged=82 end=84exit 0 
+08:40:00 #332051 run 50816491439.1: 165s head=223ca171f2d8dc9725df8e692fbd1ec41e1d2920 dispatched_at=1798015034 verdict_started_at=1798015035 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=3 blobapi=3 blobready=3 lintrefapi=7 lintrecent=7 lintprep=101 indexed=104 lint=105 orderstart=106 orderclear=106 reserve=106 premerge=107 gmheadok=108 gmheadfetch=108 gmheadtries=3 end=165exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/332051/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=3 blobapi=3 blobready=3 lintrefapi=7 lintrecent=7 lintprep=101 indexed=104 lint=105 orderstart=106 orderclear=106 reserve=106 premerge=107 gmheadok=108 gmheadfetch=108 gmheadtries=3 end=165
+08:40:00 #332051 run 50816491439.1: worker failed before a decision, retained for retry
+08:40:01 #337017 run 51198399946.1: 117s head=515b385b8f031555ca1195c97af52d54d52fbac0 dispatched_at=1798015084 verdict_started_at=1798015084 order_mode=use  Tphases=pr=1 prquery=1 gitreadskip=2 refs=3 decide=3 blobapi=3 blobready=4 lintlocal=9 lintprep=106 indexed=108 lint=111 orderstart=111 orderclear=111 reserve=112 premerge=112 gmheadok=113 gmheadfetch=113 gmheadtries=1 end=117exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/337017/head
+    cannot fetch the head
+    Tphases=pr=1 prquery=1 gitreadskip=2 refs=3 decide=3 blobapi=3 blobready=4 lintlocal=9 lintprep=106 indexed=108 lint=111 orderstart=111 orderclear=111 reserve=112 premerge=112 gmheadok=113 gmheadfetch=113 gmheadtries=1 end=117
+08:40:01 #337017 run 51198399946.1: worker failed before a decision, retained for retry
+08:40:08 #337019 run 51198317846.1: 27s head=66adc684a61d3615643c660d2778f10d50b6f37a dispatched_at=1798015180 verdict_started_at=1798015181 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=4 refs=5 decide=5 blobapi=5 blobready=6 lintrefapi=9 lintrecent=11 lintprep=15 indexed=18 lint=21 orderstart=21 orderclear=21 reserve=22 premerge=22 gmheadok=23 gmheadfetch=23 gmheadtries=1 end=27exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/337019/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=4 refs=5 decide=5 blobapi=5 blobready=6 lintrefapi=9 lintrecent=11 lintprep=15 indexed=18 lint=21 orderstart=21 orderclear=21 reserve=22 premerge=22 gmheadok=23 gmheadfetch=23 gmheadtries=1 end=27
+08:40:08 #337019 run 51198317846.1: worker failed before a decision, retained for retry
+08:40:12 #339165 run 51272253088.1: 118s head=b2470b9f0812db0d897332ecb5f2096b59a9ad8e dispatched_at=1798015093 verdict_started_at=1798015094 order_mode=use  Tphases=pr=1 prquery=2 gitreadskip=3 refs=4 decide=5 blobapi=5 blobready=6 lintrefapi=10 lintrecent=13 lintprep=106 indexed=107 lint=112 orderstart=112 orderclear=112 reserve=112 premerge=113 gmheadok=114 gmheadfetch=114 gmheadtries=1 end=118exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/339165/head
+    cannot fetch the head
+    Tphases=pr=1 prquery=2 gitreadskip=3 refs=4 decide=5 blobapi=5 blobready=6 lintrefapi=10 lintrecent=13 lintprep=106 indexed=107 lint=112 orderstart=112 orderclear=112 reserve=112 premerge=113 gmheadok=114 gmheadfetch=114 gmheadtries=1 end=118
+08:40:12 #339165 run 51272253088.1: worker failed before a decision, retained for retry
+08:40:43 #337311 run 51211435020.1: 31s head=ad49df451dbf5a583494ff1195d6c9f74df34a89 dispatched_at=1798015210 verdict_started_at=1798015211 order_mode=use  Tphases=pr=0 prquery=0 gitreadskip=2 pathverified=2 projectedfiles=2 refs=2 decide=3 blobprojected=3 lintrefapi=7 lintlocal=10 lintprep=15 indexed=17 lint=25 orderstart=26 orderclear=26 reserve=26 premerge=26 gmheadok=27 gmheadfetch=27 gmheadtries=1 end=31exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/337311/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=0 gitreadskip=2 pathverified=2 projectedfiles=2 refs=2 decide=3 blobprojected=3 lintrefapi=7 lintlocal=10 lintprep=15 indexed=17 lint=25 orderstart=26 orderclear=26 reserve=26 premerge=26 gmheadok=27 gmheadfetch=27 gmheadtries=1 end=31
+08:40:43 #337311 run 51211435020.1: worker failed before a decision, retained for retry
+08:40:59 #337310 run 51211415002.1: 54s head=f44b74d8609712fa9cad811618745200f65821dc dispatched_at=1798015205 verdict_started_at=1798015205 order_mode=use  Tphases=pr=0 prquery=0 gitreadskip=5 refs=5 decide=6 blobapi=6 blobready=7 lintlocal=14 lintprep=20 indexed=21 lint=30 orderstart=30 orderclear=30 reserve=30 premerge=31 gmheadok=31 gmheadfetch=31 gmheadtries=2 end=53exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/337310/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=0 gitreadskip=5 refs=5 decide=6 blobapi=6 blobready=7 lintlocal=14 lintprep=20 indexed=21 lint=30 orderstart=30 orderclear=30 reserve=30 premerge=31 gmheadok=31 gmheadfetch=31 gmheadtries=2 end=53
+08:41:00 #337310 run 51211415002.1: worker failed before a decision, retained for retry
+08:41:02 #337309 run 51211680820.1: 80s head=9416cdbedbfc9fbc226d4ac09c8187c34ceb3402 dispatched_at=1798015180 verdict_started_at=1798015181 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=4 refs=4 decide=5 blobapi=5 blobready=5 lintrefapi=9 lintrecent=11 lintprep=15 indexed=16 lint=25 orderstart=25 orderclear=25 reserve=25 premerge=26 gmheadok=27 gmheadfetch=27 gmheadtries=3 end=80exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/337309/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=4 refs=4 decide=5 blobapi=5 blobready=5 lintrefapi=9 lintrecent=11 lintprep=15 indexed=16 lint=25 orderstart=25 orderclear=25 reserve=25 premerge=26 gmheadok=27 gmheadfetch=27 gmheadtries=3 end=80
+08:41:02 #337309 run 51211680820.1: worker failed before a decision, retained for retry
+08:41:02 #332052 run 50816719891.1: 227s head=9b3bf77bd2fef380c43d60a60ca055619349720b dispatched_at=1798015034 verdict_started_at=1798015035 order_mode=use  Tphases=pr=0 prquery=0 gitreadskip=1 refs=2 decide=3 blobapi=3 blobready=4 lintrefapi=7 lintrecent=8 lintprep=102 indexed=105 lint=108 orderstart=108 orderclear=108 reserve=109 premerge=109 gmheadok=111 gmheadfetch=111 gmheadtries=4 end=226exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/332052/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=0 gitreadskip=1 refs=2 decide=3 blobapi=3 blobready=4 lintrefapi=7 lintrecent=8 lintprep=102 indexed=105 lint=108 orderstart=108 orderclear=108 reserve=109 premerge=109 gmheadok=111 gmheadfetch=111 gmheadtries=4 end=226
+08:41:02 #332052 run 50816719891.1: worker failed before a decision, retained for retry
+08:41:03 #337556 run 51224288749.1: 47s head=d137cb4ac3554bb9a92991e3602afcdb93996c41 dispatched_at=1798015215 verdict_started_at=1798015216 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=7 refs=7 decide=8 blobapi=8 blobready=9 lintlocal=13 lintprep=18 indexed=19 lint=19 orderstart=19 orderclear=19 reserve=19 premerge=20 gmheadok=20 gmheadfetch=20 gmheadtries=2 end=47exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/337556/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=7 refs=7 decide=8 blobapi=8 blobready=9 lintlocal=13 lintprep=18 indexed=19 lint=19 orderstart=19 orderclear=19 reserve=19 premerge=20 gmheadok=20 gmheadfetch=20 gmheadtries=2 end=47
+08:41:04 #337556 run 51224288749.1: worker failed before a decision, retained for retry
+08:41:06 #310971 run 51274247188.1: 104s head=b2d0f5875d2d29effe6aaa19d31efb8f9eed5de0 dispatched_at=1798015161 verdict_started_at=1798015162 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 refs=2 decide=3 blobapi=3 blobready=4 lintrecent=6 lintprep=90 indexed=91 lint=91 orderstart=91 orderclear=91 reserve=91 premerge=92 gmheadok=93 gmheadfetch=93 gmheadgot=104 end=104exit 1 
+    git merge (1): head: confirmed by the API
+    the file is not in the head
+    Tphases=pr=0 prquery=1 gitreadskip=2 refs=2 decide=3 blobapi=3 blobready=4 lintrecent=6 lintprep=90 indexed=91 lint=91 orderstart=91 orderclear=91 reserve=91 premerge=92 gmheadok=93 gmheadfetch=93 gmheadgot=104 end=104
+08:41:06 #310971 run 51274247188.1: worker failed before a decision, retained for retry
+08:41:16 #336460 run 51155336665.1: 7s head=cbf8993726e70ca5dc991d8f2e527294c8067add dispatched_at=1798015267 verdict_started_at=1798015269 order_mode=use  Tphases=pr=0 gitreadskip=5 refs=5 restnoverdict=6 end=6exit 1 
+    slot clean: 11 files, 2 MB, 0 leftover lock/tmp
+    file list read through the REST API (merge base, not main): no verdict, retried later
+    Tphases=pr=0 gitreadskip=5 refs=5 restnoverdict=6 end=6
+08:41:16 #336460 run 51155336665.1: worker failed before a decision, retained for retry
+08:41:18 #310204 run 51274226403.1: 115s head=28e15fd6392b07ce0889cda2c6ce332bb10113a8 dispatched_at=1798015161 verdict_started_at=1798015162 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 refs=2 decide=3 blobapi=3 blobready=4 lintrecent=6 lintprep=88 indexed=89 lint=89 orderstart=89 orderclear=89 reserve=89 premerge=91 gmheadok=91 gmheadfetch=91 gmheadgot=115 end=115exit 1 
+    git merge (1): head: confirmed by the API
+    the file is not in the head
+    Tphases=pr=0 prquery=1 gitreadskip=2 refs=2 decide=3 blobapi=3 blobready=4 lintrecent=6 lintprep=88 indexed=89 lint=89 orderstart=89 orderclear=89 reserve=89 premerge=91 gmheadok=91 gmheadfetch=91 gmheadgot=115 end=115
+08:41:18 #310204 run 51274226403.1: worker failed before a decision, retained for retry
+08:41:20 #337753 run 51229498686.1: 11s head=97833b1ab82e77c98a4a4e5c212db7e754e1cb81 dispatched_at=1798015267 verdict_started_at=1798015269 order_mode=use  Tphases=pr=0 gitreadskip=9 refs=11 restnoverdict=11 end=11exit 1 
+    slot clean: 1 files, 0 MB, 0 leftover lock/tmp
+    file list read through the REST API (merge base, not main): no verdict, retried later
+    Tphases=pr=0 gitreadskip=9 refs=11 restnoverdict=11 end=11
+08:41:20 #337753 run 51229498686.1: worker failed before a decision, retained for retry
+08:41:41 #298452 run 51168169172.1: 152s head=932fc8ee75a69440cc6f3d5f04885e5633e18b9c dispatched_at=1798015148 verdict_started_at=1798015149 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 refs=3 decide=4 blobapi=4 blobready=5 lintrecent=7 lintprep=11 indexed=12 lint=12 orderstart=12 orderclear=12 reserve=12 premerge=12 gmheadok=13 gmheadfetch=13 gmheadtries=5 end=152exit 1 
+    git merge (1): raping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).
+    fatal: unable to access 'https://github.com/lefttosolve2/open-math-agents/': The requested URL returned error: 429
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=2 refs=3 decide=4 blobapi=4 blobready=5 lintrecent=7 lintprep=11 indexed=12 lint=12 orderstart=12 orderclear=12 reserve=12 premerge=12 gmheadok=13 gmheadfetch=13 gmheadtries=5 end=152
+08:41:42 #298452 run 51168169172.1: worker failed before a decision, retained for retry
+08:41:59 #276150 run 51267672356.1: 51s head=9ce998e5014630d1ec6554dcb616e5f341168b3b dispatched_at=1798015268 verdict_started_at=1798015268 order_mode=use  Tphases=pr=0 prquery=0 gitreadskip=8 refs=9 decide=10 blobapi=10 blobready=11 lintrefapi=14 lintlocal=16 lintprep=20 indexed=21 lint=21 orderstart=21 orderclear=21 reserve=22 premerge=23 gmheadok=23 gmheadfetch=23 gmheadtries=2 end=50exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/276150/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=0 gitreadskip=8 refs=9 decide=10 blobapi=10 blobready=11 lintrefapi=14 lintlocal=16 lintprep=20 indexed=21 lint=21 orderstart=21 orderclear=21 reserve=22 premerge=23 gmheadok=23 gmheadfetch=23 gmheadtries=2 end=50
+08:41:59 #276150 run 51267672356.1: worker failed before a decision, retained for retry
+08:42:05 #332051 run 50816491439.1: 45s head=223ca171f2d8dc9725df8e692fbd1ec41e1d2920 dispatched_at=1798015279 verdict_started_at=1798015280 order_mode=use  Tphases=pr=0 prquery=0 gitreadskip=2 refs=3 decide=3 blobapi=3 blobready=4 lintrefapi=8 lintlocal=10 lintprep=14 indexed=16 lint=17 orderstart=17 orderclear=17 reserve=17 premerge=18 gmheadok=19 gmheadfetch=19 gmheadtries=2 end=45exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/332051/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=0 gitreadskip=2 refs=3 decide=3 blobapi=3 blobready=4 lintrefapi=8 lintlocal=10 lintprep=14 indexed=16 lint=17 orderstart=17 orderclear=17 reserve=17 premerge=18 gmheadok=19 gmheadfetch=19 gmheadtries=2 end=45
+08:42:05 #332051 run 50816491439.1: worker failed before a decision, retained for retry
+08:42:08 #338530 run 51251130538.1: 112s head=169abbf322ead136bda927dfe6ff97936503d257 dispatched_at=1798015215 verdict_started_at=1798015216 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 refs=3 decide=4 blobapi=4 blobready=5 lintrefapi=9 lintlocal=11 lintprep=103 indexed=105 lint=109 orderstart=109 orderclear=109 reserve=109 premerge=110 gmheadok=111 gmheadfetch=111 gmheadtries=1 end=112exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/338530/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=2 refs=3 decide=4 blobapi=4 blobready=5 lintrefapi=9 lintlocal=11 lintprep=103 indexed=105 lint=109 orderstart=109 orderclear=109 reserve=109 premerge=110 gmheadok=111 gmheadfetch=111 gmheadtries=1 end=112
+08:42:08 #338530 run 51251130538.1: worker failed before a decision, retained for retry
+08:42:09 #338531 run 51250433434.1: 113s head=62499f80fbdcd6663ccf2767907aa78735adc946 dispatched_at=1798015215 verdict_started_at=1798015216 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 refs=3 decide=4 blobapi=4 blobready=5 lintrefapi=9 lintlocal=11 lintprep=105 indexed=107 lint=109 orderstart=110 orderclear=110 reserve=110 premerge=111 gmheadok=111 gmheadfetch=111 gmheadtries=1 end=113exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/338531/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=2 refs=3 decide=4 blobapi=4 blobready=5 lintrefapi=9 lintlocal=11 lintprep=105 indexed=107 lint=109 orderstart=110 orderclear=110 reserve=110 premerge=111 gmheadok=111 gmheadfetch=111 gmheadtries=1 end=113
+08:42:09 #338531 run 51250433434.1: worker failed before a decision, retained for retry
+08:42:10 #338533 run 51251098055.1: 113s head=c6b87da05964825c5dce883841fc0896f8764bdb dispatched_at=1798015215 verdict_started_at=1798015216 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 refs=3 decide=3 blobapi=4 blobready=5 lintrefapi=9 lintlocal=11 lintprep=103 indexed=106 lint=106 orderstart=106 orderclear=106 reserve=107 premerge=107 gmheadok=108 gmheadfetch=108 gmheadtries=1 end=113exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/338533/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=2 refs=3 decide=3 blobapi=4 blobready=5 lintrefapi=9 lintlocal=11 lintprep=103 indexed=106 lint=106 orderstart=106 orderclear=106 reserve=107 premerge=107 gmheadok=108 gmheadfetch=108 gmheadtries=1 end=113
+08:42:10 #338533 run 51251098055.1: worker failed before a decision, retained for retry
+08:42:26 #276144 run 51267634626.1: 78s head=ffaa8aa4648ded6d8c59842bc7ab1d30cd351859 dispatched_at=1798015267 verdict_started_at=1798015268 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=5 refs=6 decide=7 blobapi=7 blobready=8 lintrefapi=11 lintlocal=13 lintprep=18 indexed=19 lint=19 orderstart=19 orderclear=19 reserve=19 premerge=20 gmheadok=21 gmheadfetch=21 gmheadtries=3 end=78exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/276144/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=5 refs=6 decide=7 blobapi=7 blobready=8 lintrefapi=11 lintlocal=13 lintprep=18 indexed=19 lint=19 orderstart=19 orderclear=19 reserve=19 premerge=20 gmheadok=21 gmheadfetch=21 gmheadtries=3 end=78
+08:42:26 #276144 run 51267634626.1: worker failed before a decision, retained for retry
+08:42:40 #338534 run 51251471457.1: 115s head=d1bb14f60d0f09e2f0f6f2f49877b149e9a39123 dispatched_at=1798015245 verdict_started_at=1798015245 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=4 refs=5 decide=6 blobapi=6 blobready=7 lintrefapi=10 lintlocal=12 lintprep=17 indexed=19 lint=22 orderstart=22 orderclear=22 reserve=22 premerge=23 gmheadok=23 gmheadfetch=23 gmheadtries=4 end=115exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/338534/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=4 refs=5 decide=6 blobapi=6 blobready=7 lintrefapi=10 lintlocal=12 lintprep=17 indexed=19 lint=22 orderstart=22 orderclear=22 reserve=22 premerge=23 gmheadok=23 gmheadfetch=23 gmheadtries=4 end=115
+08:42:40 #338534 run 51251471457.1: worker failed before a decision, retained for retry
+08:42:46 #339110 run 51270342125.1: 32s head=5bf27d3c64c38255bcb8e31ad07685a71a0bbd0d dispatched_at=1798015333 verdict_started_at=1798015334 order_mode=use  Tphases=pr=0 prquery=0 gitreadskip=5 refs=6 decide=6 blobapi=6 blobready=7 lintrecent=10 lintprep=15 indexed=16 lint=18 orderstart=19 orderclear=19 reserve=19 premerge=19 gmheadok=20 gmheadfetch=20 gmheadtries=1 end=32exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/339110/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=0 gitreadskip=5 refs=6 decide=6 blobapi=6 blobready=7 lintrecent=10 lintprep=15 indexed=16 lint=18 orderstart=19 orderclear=19 reserve=19 premerge=19 gmheadok=20 gmheadfetch=20 gmheadtries=1 end=32
+08:42:47 #339110 run 51270342125.1: worker failed before a decision, retained for retry
+08:42:59 #334940 run 51155367807.1: 201s head=a21782d00f06f05ac82c06a3b2c57fca0f6810dd dispatched_at=1798015177 verdict_started_at=1798015178 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=6 refs=7 decide=8 blobapi=8 blobready=8 lintrefapi=12 lintrecent=14 lintprep=18 indexed=20 lint=22 orderstart=22 orderclear=23 reserve=23 premerge=23 gmheadok=24 gmheadfetch=24 gmheadtries=5 end=201exit 1 
+    git merge (1): raping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).
+    fatal: unable to access 'https://github.com/lefttosolve2/open-math-agents/': The requested URL returned error: 429
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=6 refs=7 decide=8 blobapi=8 blobready=8 lintrefapi=12 lintrecent=14 lintprep=18 indexed=20 lint=22 orderstart=22 orderclear=23 reserve=23 premerge=23 gmheadok=24 gmheadfetch=24 gmheadtries=5 end=201
+08:43:00 #335264 run 51155495069.1: 173s head=3c8221ea712b032c6a18cc762f8cb65d98639f21 dispatched_at=1798015205 verdict_started_at=1798015206 order_mode=use  Tphases=pr=0 prquery=0 gitreadskip=5 refs=6 decide=6 blobapi=6 blobready=7 lintlocal=13 lintprep=17 indexed=19 lint=20 orderstart=20 orderclear=20 reserve=20 premerge=21 gmheadok=22 gmheadfetch=22 gmheadtries=5 end=173exit 1 
+    error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429
+    fatal: expected flush after ref listing
+    cannot fetch the head
+    Tphases=pr=0 prquery=0 gitreadskip=5 refs=6 decide=6 blobapi=6 blobready=7 lintlocal=13 lintprep=17 indexed=19 lint=20 orderstart=20 orderclear=20 reserve=20 premerge=21 gmheadok=22 gmheadfetch=22 gmheadtries=5 end=173
+08:43:00 #334940 run 51155367807.1: worker failed before a decision, retained for retry
+08:43:00 #335264 run 51155495069.1: worker failed before a decision, retained for retry
+08:43:05 #339152 run 51271670629.1: 50s head=ea8017fc792304b742130e05ae23183aff209d57 dispatched_at=1798015333 verdict_started_at=1798015334 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=5 refs=6 decide=6 blobapi=6 blobready=7 lintrecent=10 lintprep=14 indexed=15 lint=23 landedasked=24 earlylanded=24 premerge=24 end=50exit 0 already on main
+08:43:08 #339154 run 51271908868.1: 39s head=6d8cbdf301566ca330fa68d208a61411b0c87e9f dispatched_at=1798015348 verdict_started_at=1798015349 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=3 refs=3 decide=4 blobapi=4 blobready=4 lintlocal=11 lintprep=16 indexed=17 lint=26 earlyonmain=26 premerge=26 end=39exit 0 already on main
+08:43:14 #340108 run 51287438818.1: 4s head=3106b6a88a4a35ab4998e7304b766ef0a46bf270 dispatched_at=1798015388 verdict_started_at=1798015389 order_mode=use  Tphases=pr=0 gitreadskip=3 refs=4 restnoverdict=4 end=4exit 1 
+    slot clean: 8 files, 2 MB, 0 leftover lock/tmp
+    file list read through the REST API (merge base, not main): no verdict, retried later
+    Tphases=pr=0 gitreadskip=3 refs=4 restnoverdict=4 end=4
+08:43:14 #340108 run 51287438818.1: worker failed before a decision, retained for retry
+08:43:35 #311574 run 51274269527.1: 146s head=fa82812016c4abca28c2d61dca0b15fd7beefc0b dispatched_at=1798015268 verdict_started_at=1798015269 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 refs=3 decide=4 blobapi=4 blobready=5 lintreuse=8 lintprep=100 indexed=101 lint=102 orderstart=102 orderclear=102 reserve=102 premerge=103 gmheadok=104 gmheadfetch=104 gmheadtries=2 gmheadgot=144 end=146exit 1 
+    git merge (1): head: confirmed by the API
+    head fetch: refused 1 times, then read
+    the file is not in the head
+    Tphases=pr=0 prquery=1 gitreadskip=2 refs=3 decide=4 blobapi=4 blobready=5 lintreuse=8 lintprep=100 indexed=101 lint=102 orderstart=102 orderclear=102 reserve=102 premerge=103 gmheadok=104 gmheadfetch=104 gmheadtries=2 gmheadgot=144 end=146
+08:43:35 #311574 run 51274269527.1: worker failed before a decision, retained for retry
+08:43:37 #280971 run 51267707658.1: 24s head=11a5a9e99dde9e01275c19e7c46bf500d819fb97 dispatched_at=1798015390 verdict_started_at=1798015392 order_mode=use  Tphases=pr=0 prquery=0 gitreadskip=2 refs=3 decide=4 blobapi=4 blobready=5 lintlocal=10 lintprep=15 indexed=16 lint=16 orderstart=16 orderclear=16 reserve=17 premerge=18 gmheadok=18 gmheadfetch=18 gmheadtries=1 end=24exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/280971/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=0 gitreadskip=2 refs=3 decide=4 blobapi=4 blobready=5 lintlocal=10 lintprep=15 indexed=16 lint=16 orderstart=16 orderclear=16 reserve=17 premerge=18 gmheadok=18 gmheadfetch=18 gmheadtries=1 end=24
+08:43:37 #280971 run 51267707658.1: worker failed before a decision, retained for retry
+08:43:45 #308131 run 51274226505.1: 262s head=1aaa2b9018a51fd241e87d9a659aa1429749df38 dispatched_at=1798015161 verdict_started_at=1798015162 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 refs=2 decide=3 blobapi=3 blobready=4 lintrefapi=8 lintrecent=8 lintprep=89 indexed=89 lint=90 orderstart=90 orderclear=90 reserve=90 premerge=91 gmheadok=92 gmheadfetch=92 gmheadtries=5 end=262exit 1 
+    error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429
+    fatal: expected flush after ref listing
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=2 refs=2 decide=3 blobapi=3 blobready=4 lintrefapi=8 lintrecent=8 lintprep=89 indexed=89 lint=90 orderstart=90 orderclear=90 reserve=90 premerge=91 gmheadok=92 gmheadfetch=92 gmheadtries=5 end=262
+08:43:45 #308131 run 51274226505.1: worker failed before a decision, retained for retry
+08:43:46 #338938 run 51267224849.1: 95s head=9a3c90d5f8b29085c6b19bd6870cab933de2d531 dispatched_at=1798015330 verdict_started_at=1798015331 order_mode=use  Tphases=pr=0 prquery=0 gitreadskip=4 refs=5 decide=6 blobapi=6 blobready=7 lintrecent=11 lintprep=17 indexed=18 lint=27 orderstart=27 orderclear=27 reserve=27 premerge=27 gmheadok=28 gmheadfetch=28 gmheadtries=3 end=95exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/338938/head
+    cannot fetch the head
+    Tphases=pr=0 prquery=0 gitreadskip=4 refs=5 decide=6 blobapi=6 blobready=7 lintrecent=11 lintprep=17 indexed=18 lint=27 orderstart=27 orderclear=27 reserve=27 premerge=27 gmheadok=28 gmheadfetch=28 gmheadtries=3 end=95
+08:43:46 #338938 run 51267224849.1: worker failed before a decision, retained for retry
+08:43:50 #336890 run 51187566428.1: 33s head=5c456ca4bbec4a24aac64476d26d1ac6568c1b95 dispatched_at=1798015395 verdict_started_at=1798015396 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=3 refs=4 decide=5 blobapi=5 blobready=6 lintlocal=10 lintprep=14 indexed=15 lint=15 orderstart=15 orderclear=15 reserve=16 premerge=17 gmheadleft=1 gmfilelock=17 gmheadok=18 gmheadfetch=18 gmheadtries=1 end=33exit 1 merged by git
+    fatal: expected 'acknowledgments'
+    cannot fetch the head
+    not merged by git: a physics problem's file never goes through the merge API (it cannot pin main): reviewed again
+    Tphases=pr=0 prquery=1 gitreadskip=3 refs=4 decide=5 blobapi=5 blobready=6 lintlocal=10 lintprep=14 indexed=15 lint=15 orderstart=15 orderclear=15 reserve=16 premerge=17 gmheadleft=1 gmfilelock=17 gmheadok=18 gmheadfetch=18 gmheadtries=1 end=33
+08:43:50 #336890 run 51187566428.1: worker failed before a decision, retained for retry
+08:44:05 #336640 run 51168235564.1: 116s head=fbef51343fc1772de9d7129f2aefc760ee4b1e00 dispatched_at=1798015327 verdict_started_at=1798015328 order_mode=use  Tphases=pr=1 prquery=2 gitreadskip=2 refs=3 decide=3 blobapi=3 blobready=4 lintrecent=5 lintprep=90 indexed=91 lint=91 orderstart=91 orderclear=91 reserve=91 premerge=92 gmheadok=93 gmheadfetch=93 gmheadtries=2 end=116exit 1 
+    git merge (1): head: confirmed by the API
+    fatal: couldn't find remote ref refs/pull/336640/head
+    cannot fetch the head
+    Tphases=pr=1 prquery=2 gitreadskip=2 refs=3 decide=3 blobapi=3 blobready=4 lintrecent=5 lintprep=90 indexed=91 lint=91 orderstart=91 orderclear=91 reserve=91 premerge=92 gmheadok=93 gmheadfetch=93 gmheadtries=2 end=116
+08:44:05 #336640 run 51168235564.1: worker failed before a decision, retained for retry
